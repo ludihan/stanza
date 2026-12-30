@@ -1,0 +1,6 @@
+mobile/android/** linguist-detectable=false
+mobile/ios/** linguist-detectable=false
+mobile/windows/** linguist-detectable=false
+mobile/macos/** linguist-detectable=false
+mobile/linux/** linguist-detectable=false
+mobile/web/** linguist-detectable=false
